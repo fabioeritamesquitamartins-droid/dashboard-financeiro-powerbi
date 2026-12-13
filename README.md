@@ -64,5 +64,5 @@ Fornecer à diretoria executiva uma visão clara e interativa do desempenho come
 
 Desenvolvido por **Fábio Martins**
 
-* 🔗 **LinkedIn:** [https://linkedin.com](https://linkedin.com)
-* 💻 **GitHub:** [https://github.com](https://github.com)
+* 🔗 **LinkedIn:** https://linkedin.com
+* 💻 **GitHub:** https://github.com
